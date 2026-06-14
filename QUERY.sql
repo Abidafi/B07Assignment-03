@@ -92,6 +92,8 @@ INSERT INTO Bookings (booking_id, user_id, match_id, seat_number, payment_status
 -- ASSIGNMENT PART 2: DATA EXECUTION QUERIES
 -- =========================================================================
 
+-- Note: CAST to INT applied to match the exact integer formatting required by the assignment's sample output layout.
+
 -- Query 1: Retrieve all upcoming football matches belonging to the 'Champions League' where the match status is 'Available'.
 SELECT match_id, fixture, CAST(base_ticket_price AS INT) AS base_ticket_price
 FROM Matches
